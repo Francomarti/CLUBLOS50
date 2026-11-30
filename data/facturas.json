@@ -58,5 +58,17 @@
     "fechaPago": null,
     "medioPago": null,
     "pdf": "https://drive.google.com/file/d/1GIbUeynqf2gPMzVr0MDXZCDnisVtIpQu/view?usp=sharing"
+  },
+  {
+    "id": 6,
+    "numero": "0",
+    "fecha": "2026-11-29",
+    "concepto": "Noviembre",
+    "monto": 654000,
+    "estado": "pendiente",
+    "montoPagado": 0,
+    "fechaPago": null,
+    "medioPago": null,
+    "pdf": null
   }
 ]
