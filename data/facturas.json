@@ -53,8 +53,8 @@
     "fecha": "2026-11-02",
     "concepto": "Octubre",
     "monto": 654000,
-    "estado": "pendiente",
-    "montoPagado": 0,
+    "estado": "pagada",
+    "montoPagado": 654000,
     "fechaPago": null,
     "medioPago": null,
     "pdf": "https://drive.google.com/file/d/1GIbUeynqf2gPMzVr0MDXZCDnisVtIpQu/view?usp=sharing"
